@@ -1,0 +1,9 @@
+services:
+  sub2-model-middleware:
+    build: .
+    container_name: sub2-model-middleware
+    restart: unless-stopped
+    ports:
+      - "28080:28080"
+    env_file:
+      - .env
